@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shayna Rose Moderování</title>
+<style>
+body { margin:0; padding:0; font-family: Arial, sans-serif; background:#111; color:#eee; line-height:1.6; }
+a { color:inherit; text-decoration:none; }
+header { background:#ff69b4; padding:20px; text-align:center; }
+header h1 { margin:0; font-size:2rem; }
+nav { background:#222; text-align:center; }
+nav a { display:inline-block; padding:10px 20px; margin:5px; color:white; font-weight:bold; border-radius:4px; transition:0.3s; }
+nav a.active, nav a:hover { background:white; color:#ff69b4; }
+main { max-width:1200px; margin:20px auto; display:flex; justify-content:center; }
+.sidebar { display:flex; flex-direction:column; min-width:200px; justify-content:center; }
+.sidebar a { background:#333; color:#eee; padding:10px; margin-bottom:5px; border-radius:4px; text-align:left; cursor:pointer; transition:0.3s; width:180px; }
+.sidebar a.active, .sidebar a:hover { background:#ff69b4; color:#111; }
+.content { flex:1; border:1px solid #ff69b4; border-radius:8px; background:#222; padding:20px; min-height:200px; }
+.content p { margin:0 0 10px 0; }
+footer { text-align:center; padding:20px; border-top:2px solid #ff69b4; margin-top:30px; font-size:0.9rem; }
+</style>
+</head>
+<body>
+<header>
+<h1>Shayna Rose Moderování</h1>
+<nav>
+<a href="#" class="active" data-section="onas">O nás</a>
+<a href="#" data-section="kalendar">Kalendář akcí</a>
+<a href="#" data-section="kontakty">Kontakty</a>
+<a href="#" data-section="nabidky">Nabídky</a>
+</nav>
+</header>
+<main>
+<div id="onas" class="section" style="display:flex;">
+<div class="sidebar">
+<a data-target="historie" class="active">Historie</a>
+<a data-target="projekty">Projekty</a>
+<a data-target="tym">Tým</a>
+</div>
+<div class="content" id="historie">
+<p>Shayna Rose Moderování působí již 8 let a během této doby jsme získali rozsáhlé zkušenosti s moderováním online komunit všech typů.</p>
+<p>Naši moderátoři pravidelně absolvují školení a workshopy, aby byli schopni efektivně zajišťovat bezpečný a přátelský prostor pro všechny členy komunity.</p>
+<p>Dbáme na transparentnost, spolupráci a neustálé zlepšování metod moderování. Naším cílem je vytvářet prostředí, kde se lidé cítí respektovaní a chránění před nevhodným chováním.</p>
+<p>V posledních letech jsme rozšířili naše aktivity o interaktivní online workshopy, prezentace pro školy a neziskové organizace a speciální programy pro mladé moderátory.</p>
+<p>Díky našim zkušenostem a zapojení do různých projektů můžeme efektivně předávat znalosti a podporovat růst komunit všech věkových kategorií.</p>
+</div>
+<div class="content" id="projekty" style="display:none;">
+<p>Realizujeme různé projekty, které zahrnují školení nových moderátorů, online akce a prezentace pro komunitní platformy.</p>
+<p>Každý projekt je navržen tak, aby přinášel praktické zkušenosti a možnost aplikovat naučené dovednosti v reálných situacích.</p>
+<p>Pravidelně sledujeme moderní trendy v moderování a komunikaci, abychom byli vždy krok napřed a poskytovali nejlepší podporu komunitám, které spravujeme.</p>
+<p>Naši členové mají možnost se zapojit do unikátních komunitních projektů, získat certifikáty a zpětnou vazbu od zkušených moderátorů, což výrazně posiluje jejich dovednosti a profesionální růst.</p>
+<p>Projekty se také zaměřují na rozvoj bezpečné online komunikace a etiky v digitálním prostředí.</p>
+</div>
+<div class="content" id="tym" style="display:none;">
+<p>Náš tým se skládá z odbornic na moderování, komunikaci a online bezpečnost.</p>
+<p>Každá členka týmu pravidelně absolvuje školení a semináře, aby mohla poskytovat nejlepší podporu komunitám.</p>
+<p>Spolupráce uvnitř týmu je klíčová, sdílíme zkušenosti a metodiky, aby každý projekt byl úspěšný.</p>
+<img src="IMAGES/ples.jpg" alt="ples">
+</div>
+</div>
+<div id="kalendar" class="section" style="display:none;">
+<div class="sidebar">
+<a data-target="datumy" class="active">Datumy akcí</a>
+<a data-target="registrace">Registrace</a>
+</div>
+<div class="content" id="datumy">
+<p>Nadcházející akce Shayna Rose zahrnují:</p>
+<ul>
+<li>15. 12. 2025: Online školení pro nové moderátory</li>
+<li>22. 12. 2025: Interaktivní setkání komunity</li>
+<li>5. 1. 2026: Workshop bezpečné komunikace</li>
+<li>12. 1. 2026: Veřejná prezentace moderování komunit</li>
+</ul>
+<p>Každý účastník získá materiály, certifikát a možnost diskutovat s odborníky z praxe.</p>
+<p>Registrace je otevřená pro všechny, kteří chtějí získat zkušenosti s moderováním a komunitní komunikací.</p>
+</div>
+<div class="content" id="registrace" style="display:none;">
+<p>Proces registrace je jednoduchý a rychlý. Stačí vyplnit online formulář a potvrdit účast.</p>
+<p>Po registraci získáte všechny potřebné materiály a přístup k online platformám pro sledování akcí.</p>
+</div>
+</div>
+<div id="kontakty" class="section" style="display:none;">
+<div class="sidebar">
+<a data-target="kontaktinfo" class="active">Kontaktní údaje</a>
+<a data-target="podpora">Technická podpora</a>
+<a data-target="social">Sociální sítě</a>
+</div>
+<div class="content" id="kontaktinfo">
+<p>Email: mcbrideshaynarose@gmail.com</p>
+<p>Telefon: +420 123 456 789</p>
+<p>Adresa: Ulice 123, 100 00 Praha</p>
+<p>Naše kontakty jsou k dispozici každý pracovní den a poskytují informace o aktivitách a projektech Shayna Rose.</p>
+</div>
+<div class="content" id="podpora" style="display:none;">
+<p>Technická podpora je k dispozici každý den od 9:00 do 18:00 a pomáhá s řešením problémů a správou komunit.</p>
+<p>Poskytujeme také návody a materiály, které usnadňují práci moderátorům.</p>
+</div>
+<div class="content" id="social" style="display:none;">
+<p>Sledujte nás na sociálních sítích, kde sdílíme novinky, tipy a informace o projektech.</p>
+<p>Naše sociální sítě jsou platformou pro komunikaci s komunitou a výměnu zkušeností mezi moderátory.</p>
+</div>
+</div>
+<div id="nabidky" class="section" style="display:none;">
+<div class="sidebar" style="justify-content:center;">
+<a data-target="moderatori" class="active">Moderátoři</a>
+<a data-target="bonusy">Bonusy</a>
+</div>
+<div class="content" id="moderatori">
+<p>Připojte se jako moderátor a získejte praktické zkušenosti, certifikáty a možnost stát se součástí komunity Shayna Rose.</p>
+<p>Nabízíme školení, materiály ke stažení a možnost účasti na exkluzivních projektech.</p>
+<p>Moderování je skvělá příležitost k osobnímu růstu a získání zkušeností v online komunitách.</p>
+<img src="IMAGES/mikrofony.jpg" alt="mikrofony" width= "300" height="200">
+</div>
+<div class="content" id="bonusy" style="display:none;">
+<p>Bonusy zahrnují školení, certifikáty, materiály ke stažení a možnost účasti na uzavřených projektech Shayna Rose.</p>
+<p>Každý bonus je navržen tak, aby přinášel hodnotu a podporoval rozvoj schopností našich členů.</p>
+</div>
+</div>
+</main>
+<footer>
+<p>&copy; 2025 Shayna Rose Moderování</p>
+</footer>
+<script>
+const sectionLinks = document.querySelectorAll('nav a');
+const sections = document.querySelectorAll('.section');
+sectionLinks.forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    const target = link.getAttribute('data-section');
+    sections.forEach(sec => sec.style.display='none');
+    document.getElementById(target).style.display='flex';
+    sectionLinks.forEach(l => l.classList.remove('active'));
+    link.classList.add('active');
+    const sidebarLinks = document.getElementById(target).querySelectorAll('.sidebar a');
+    sidebarLinks.forEach(s => s.classList.remove('active'));
+    const contents = document.getElementById(target).querySelectorAll('.content');
+    contents.forEach(c => c.style.display='none');
+    sidebarLinks[0].classList.add('active');
+    contents[0].style.display='block';
+  });
+});
+const sidebarLinks = document.querySelectorAll('.sidebar a');
+sidebarLinks.forEach(link => {
+  link.addEventListener('click', e => {
+    const parent = link.closest('.section');
+    const target = link.getAttribute('data-target');
+    parent.querySelectorAll('.content').forEach(c => c.style.display='none');
+    parent.querySelector('#'+target).style.display='block';
+    parent.querySelectorAll('.sidebar a').forEach(l => l.classList.remove('active'));
+    link.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
